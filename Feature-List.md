@@ -5,7 +5,7 @@
 * Users can login with a demo user to try the site.
 * Users can't use any features without logging in.
 * Logged in users are directed to their feed.
-* Logged out users are directed to a page with recent articles.
+* Logged out users are directed back to login page.
 
 ## Feature 1 - Images
 * Logged in users can post images.
