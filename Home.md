@@ -1,1 +1,1 @@
-Welcome to the instaspam wiki!
+# Welcome to Instaspam.
