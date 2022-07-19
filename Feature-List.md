@@ -43,6 +43,7 @@
 * Search Bar
 * Public vs. private profiles
 * Followers list
+* Multiple pictures per post allowed
 
 
 Footer
