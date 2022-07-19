@@ -18,6 +18,10 @@ Acceptance Criteria:
 
 ### Demo Login
 * As an unregistered user, I would like to be able to log in as a guest to explore the website and all its functionality.
-    * When I'm on the /signup or /login page:
+    * When I'm on the `/signup` or `/login` page:
         * I can click on a Demo User button to log me in as a guest user.
             * So that I can test the site's features and functionality without needing any credentials.
+
+Acceptance Criteria:
+* There should be a "Demo Log in" button accessible on the sign up and log in page.
+* The website should log the user in as a default guest user, and redirect the user to its personal feed.
