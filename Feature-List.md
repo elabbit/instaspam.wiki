@@ -10,36 +10,40 @@
 ## Feature 1 - Images
 * Logged in users can post images.
 * Logged in users can edit and delete their own images.
-* All users can view their own images.
+* All logged in users can view their own images and other users images as well.
 
 ## Feature 2 - Comments
 * Logged in users can post comments on posts.
 * Logged in users can edit and delete their own posts.
 * Only logged in users can view comments on posts.
 
-## 2. Hosting on Heroku
+## Feature 3 - Likes
+* Logged in users can add a like to posts.
+* Logged in users can remove their own likes from posts.
 
-## 5. Follows and Feed
-* Logged in users can follow other users
-* Logged in users feed will display articles written by users they follow
+## Feature 4 - Follows and Feed
+* Logged in users can follow other users, and unfollow them as well
+* Logged in users feed will display posts written by users they follow
 
-## 6. Likes
-* Logged in users can like articles and comments.
-* Logged in users can remove their own likes from articles and comments.
+## Hosting on Heroku
 
-## 7. Production README
+## Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
 * Link to live site
 * Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
+* Discussion of two full CRUD features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
+* Images of live site
 
-## 8. Bonus Features
-* Game related tags based on topic/categories
-* Users can bookmark articles
+## Bonus Features (To be implemented)
+* Hashtags based on topic/categories
+* Search Bar
+* Public vs. private profiles
+* Followers list
+
 
 Footer
 © 2022 GitHub, Inc.
