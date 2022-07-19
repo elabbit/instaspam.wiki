@@ -1,26 +1,23 @@
 # InstaSpam Feature List
 
-## Feature 1 - Images
-* 
-
-## 1. New account creation, log in, log out, and guest/demo login
+## New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can login with a demo user to try the site.
-* Users can't use certain features without logging in.
+* Users can't use any features without logging in.
 * Logged in users are directed to their feed.
 * Logged out users are directed to a page with recent articles.
 
+## Feature 1 - Images
+* Logged in users can post images.
+* Logged in users can edit and delete their own images.
+* All users can view their own images.
+
+## Feature 2 - Comments
+* Logged in users can post comments on posts.
+* Logged in users can edit and delete their own posts.
+* Only logged in users can view comments on posts.
+
 ## 2. Hosting on Heroku
-
-## 3. Moetaku Articles
-* Logged in users can post articles.
-* Logged in users can edit and delete their own articles.
-* All users can view most recent articles.
-
-## 4. Article comments
-* Logged in users can post comments on articles.
-* Logged in users can edit and delete their own comments.
-* All users can view comments on articles.
 
 ## 5. Follows and Feed
 * Logged in users can follow other users
