@@ -8,7 +8,7 @@
         * The website should log me in upon successful registration.
     * When I enter invalid data on the sign-up form:
         * The website should inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-            * So that I can try resubmit valid inputs without retyping them for convenience.
+            * So that I can try resubmit valid inputs conveniently.
 
 Acceptance Criteria:
 * Upon clicking the "Sign Up" button, the user should be redirected to the sign up page.
