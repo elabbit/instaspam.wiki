@@ -1,6 +1,6 @@
 ## Users
 ### Sign Up
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+* As an unregistered user, I want to be able to sign up for the website via a sign-up form.
     * When I'm on the `/signup` page:
         * There should be a styled form allowing me to input my email, name, username, and password.
         * The website should log me in upon successful registration.
@@ -14,3 +14,10 @@ Acceptance Criteria:
 * If the form is submitted with invalid data, the form should re-render with error messages.
 * There should be a "Log in" Navlink under the form that redirects the user to the Log in page.
 * The website should log the user in after successfully submitting a sign up form, and redirect them to their personal feed.
+
+
+### Demo Login
+* As an unregistered user, I would like to be able to log in as a guest to explore the website and all its functionality.
+    * When I'm on the /signup or /login page:
+        * I can click on a Demo User button to log me in as a guest user.
+            * So that I can test the site's features and functionality without needing any credentials.
