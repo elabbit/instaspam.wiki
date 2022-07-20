@@ -86,4 +86,22 @@ Acceptance Criteria:
 * When the user clicks the remove button on their comment, it will be deleted.
 * If the user decides they don't want to delete the comment anymore, they can cancel.
 
+## Likes
+
+### Adding Likes
+* As a logged-in user, you will be able to click on a like icon that will add one like to the post.
+
+Acceptance Criteria:
+* The like icon will only implement its functionality or display when the user is logged in
+* When a post receives a like the count of likes on the post will update dynamically
+* Each post will keep count of the amount of likes its received
+
+### Removing Likes
+* As a logged-in user, you will be able to click on the same like icon that will also remove the like from the post.
+
+Acceptance Criteria:
+* The like icon will only implement its functionality or display when the user is logged in
+* When a post has a like removed the count of likes on the post will update dynamically
+* Each post will keep count of the amount of likes its received
+
 
