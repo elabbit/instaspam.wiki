@@ -104,4 +104,10 @@ Acceptance Criteria:
 * When a post has a like removed the count of likes on the post will update dynamically
 * Each post will keep count of the amount of likes its received
 
+### Viewing Likes
+* The amount of likes will display under each post.
+
+Acceptance Criteria:
+* The user has to click on the individual post to see the amount of likes associated with the post
+
 
