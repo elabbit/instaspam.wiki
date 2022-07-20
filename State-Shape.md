@@ -3,7 +3,7 @@
     post: {
         postId: {
           postdata,
-          user: {userData of image}
+          user: {userData of post}
             comment:{
                 commentId: {
                         commentData,
