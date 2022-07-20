@@ -25,3 +25,13 @@ Acceptance Criteria:
 Acceptance Criteria:
 * There should be a "Demo Log in" button accessible on the sign up and log in page.
 * The website should log the user in as a default guest user, and redirect the user to its personal feed.
+
+### Log Out
+* As a logged-in user, I want to be able to log out via a log out button on the navigation bar.
+    * While on any page of the site:
+        * I can log out of my account and be redirected to the home page.
+            * So that I can easily log out and keep my information secure.
+
+Acceptance Criteria:
+* There should be a "Log Out" button on the home page or profile page.
+* When users click the "Log Out" button, log the user out and redirect them to the home page.
