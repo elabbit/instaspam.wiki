@@ -36,13 +36,46 @@ Acceptance Criteria:
 * There should be a `Logout` button on the navigation bar.
 * When users click the `Logout` button, log the user out and redirect them to the home page.
 
-## Posts
+### Posts
+## Creating a Post
+* As a logged in user, I can upload new posts to my profile...
+    * So that I can share details about myself or anything I want to show to others.
 
+Acceptance Criteria:
+* There should be a `Create a Post` button in the navigation bar allowing a logged in user to create a new post.
+* The user can input details including the photo they want to post and its caption.
+* If the form is submitted with invalid data or file types, the form should re-render with error messages.
+* If the form is submitted correctly, the user should be redirected to their profile page.
 
+### Viewing Posts
+* As a logged in user, I want to be able to browse, like, or comment on other peoples posts...
+    * So that I can interact with the instaspam community.
+* As a logged out user, I will not be able to view or interact with any content on the site unless I register...
+    * So I have an incentive to register and be part of the community.
 
+Acceptance Criteria:
+* There should be a gallery of posts available on my personal feed populated by those which I follow (and ads).
+* The user should be able to select a specific post and have it become enlarged via a modal.
+* A user's profile page should display all of their posts.
+* The logged in user should be able to like and comment on any post.
+* The logged out user should not be able to interact or view any post.
 
+### Editing a Post
+* As a logged in user, I want to be able to edit my posts...
+    * So that I can fix any mistakes and modify any photos or details on my caption.
 
+Acceptance Criteria:
+* There should be a button that only appears on the corresponding user's post, allowing them to edit that post.
+* There should be a `Cancel` and `Done` button on the form that disregards all changes and saves all changes respectively.
 
+### Deleting a Post
+* As a logged in user, I want to be able to delete my post by clicking a `Delete` button associated with a specific post...
+    * So that I can remove unwanted posts from my profile.
+
+Acceptance Criteria:
+* Clicking the `Delete` button should prompt the user with a confirmation button.
+* When the delete is confirmed, the post should be permanently removed from the user's profile page and be unavailable on the website.
+* The `Delete` button should only be available to the post owner.
 
 ## Comments 
 
@@ -110,4 +143,28 @@ Acceptance Criteria:
 Acceptance Criteria:
 * The user has to click on the individual post to see the amount of likes associated with the post
 
+### Follows and Feed
+## Following a User
+* As a logged in user, I want to be able to follow another user on the site...
+    * So that I can establish a connection with them and see their posts on my feed.
 
+Acceptance Criteria:
+* If I am not currently following a user, there should be a `Follow` button next to the user's username on their posts and profile page.
+* If I am currently following a user, the `Follow` button should be replaced with an icon indicating that user is being followed.
+* A users feed on the home page should be populated with posts from users they follow.
+
+## Viewing Followers/Following
+* As a logged in user, I want to be able to see who a user follows and who follows that user...
+    * So that I can manage my followers/following and view the followers/following of another user.
+
+Acceptance Criteria:
+* There should be a `Followers` and `Following` label on a users profile page.
+* When clicking on a label, a modal should appear with a list of all the users followers or following respectively.
+
+## Deleting a Follow
+* As a logged in user, I want to be able to unfollow a user...
+    * So that I am no longer connected to the user and can no longer see that users post on my feed.
+
+Acceptance Criteria:
+* When clicking on the following icon, a modal should appear which gives the user to `Unfollow` a user or `Cancel`.
+* When unfollowing a user is successful, the icon should be replaced with a `Follow` button.
