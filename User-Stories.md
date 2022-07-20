@@ -36,7 +36,7 @@ Acceptance Criteria:
 * There should be a `Logout` button on the navigation bar.
 * When users click the `Logout` button, log the user out and redirect them to the home page.
 
-### Posts
+## Posts
 
 
 
