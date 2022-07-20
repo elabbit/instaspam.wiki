@@ -12,7 +12,7 @@ Acceptance Criteria:
 * Upon clicking the `Sign Up` button, the user should be redirected to the sign up page.
     * The sign-up form should only appear and be accessible to users not currently logged in.
 * If the form is submitted with invalid data, the form should re-render with error messages.
-* There should be a "Log in" Navlink under the form that redirects the user to the Log in page.
+* There should be a `Log in` Navlink under the form that redirects the user to the Log in page.
 * The website should log the user in after successfully submitting a sign up form, and redirect them to their personal feed.
 
 
@@ -23,7 +23,7 @@ Acceptance Criteria:
             * So that I can test the site's features and functionality without needing any credentials.
 
 Acceptance Criteria:
-* There should be a `Demo Log in` button accessible on the sign up and log in page.
+* There should be a `Demo Login` button accessible on the sign up and log in page.
 * The website should log the user in as a default guest user, and redirect the user to its personal feed.
 
 ### Log Out
@@ -33,5 +33,7 @@ Acceptance Criteria:
             * So that I can easily log out and keep my information secure.
 
 Acceptance Criteria:
-* There should be a `Log Out` button on the home page or profile page.
-* When users click the `Log Out` button, log the user out and redirect them to the home page.
+* There should be a `Logout` button on the navigation bar.
+* When users click the `Logout` button, log the user out and redirect them to the home page.
+
+### Posts
