@@ -3,19 +3,21 @@
     post: {
         postId: {
           postdata,
-          user: {userData of post}
-            comment:{
-                commentId: {
-                        commentData,
-                        user: {userData for who comments}
-                    },
-            },
+          userId,
           likes: {
                 likeId: likeData,
             },
         },
     }
-    userFollows: {normalizedUserData},
-    followingUser: {normalizedUserData},
+    comment:{
+                commentId: {
+                        commentData,
+                        userId
+                    },
+            },
+    user:{
+          userFollows: {normalizedUserData},
+          followingUser: {normalizedUserData},
+          }
 }
 ```
