@@ -1,8 +1,8 @@
 ``` store = {
     session: {},
-    image: {
-        imageId: {
-          imagedata,
+    post: {
+        postId: {
+          postdata,
           user: {userData of image}
             comment:{
                 commentId: {
