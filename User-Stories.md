@@ -36,8 +36,8 @@ Acceptance Criteria:
 * There should be a `Logout` button on the navigation bar.
 * When users click the `Logout` button, log the user out and redirect them to the home page.
 
-### Posts
-## Creating a Post
+## Posts
+### Creating a Post
 * As a logged in user, I can upload new posts to my profile...
     * So that I can share details about myself or anything I want to show to others.
 
@@ -143,8 +143,8 @@ Acceptance Criteria:
 Acceptance Criteria:
 * The user has to click on the individual post to see the amount of likes associated with the post
 
-### Follows and Feed
-## Following a User
+## Follows and Feed
+### Following a User
 * As a logged in user, I want to be able to follow another user on the site...
     * So that I can establish a connection with them and see their posts on my feed.
 
@@ -153,7 +153,7 @@ Acceptance Criteria:
 * If I am currently following a user, the `Follow` button should be replaced with an icon indicating that user is being followed.
 * A users feed on the home page should be populated with posts from users they follow.
 
-## Viewing Followers/Following
+### Viewing Followers/Following
 * As a logged in user, I want to be able to see who a user follows and who follows that user...
     * So that I can manage my followers/following and view the followers/following of another user.
 
@@ -161,7 +161,7 @@ Acceptance Criteria:
 * There should be a `Followers` and `Following` label on a users profile page.
 * When clicking on a label, a modal should appear with a list of all the users followers or following respectively.
 
-## Deleting a Follow
+### Deleting a Follow
 * As a logged in user, I want to be able to unfollow a user...
     * So that I am no longer connected to the user and can no longer see that users post on my feed.
 
