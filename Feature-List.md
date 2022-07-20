@@ -1,4 +1,4 @@
-# InstaSpam Feature List
+# Instaspam Feature List
 
 ## New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
@@ -7,10 +7,10 @@
 * Logged in users are directed to their feed.
 * Logged out users are directed back to login page.
 
-## Feature 1 - Images
-* Logged in users can post images.
-* Logged in users can edit and delete their own images.
-* All logged in users can view their own images and other users images as well.
+## Feature 1 - Posts
+* Logged in users can post posts.
+* Logged in users can edit and delete their own posts.
+* All logged in users can view their own posts and other users posts as well.
 
 ## Feature 2 - Comments
 * Logged in users can post comments on posts.
